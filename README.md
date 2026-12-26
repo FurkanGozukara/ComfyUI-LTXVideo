@@ -1,3 +1,70 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# ComfyUI-LTXVideo: LTX 2.3 and LTX 2.5 Video Nodes
+
+**Lightricks' official ComfyUI nodes for LTX video models with sound, plus one SECourses fix that repairs the LTX 2.3 Foley presets.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=SkXrYezeEDc"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Lightricks/ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo)
+
+ComfyUI-LTXVideo is the node pack by Lightricks for its LTX models, which create video and audio together. It brings the loaders, guiders and IC-LoRA nodes for text to video, image to video, motion tracking and upscaling.
+
+The SECourses ComfyUI and SwarmUI installers use this fork. It fixes the error "'AttentionTensorContainer' object has no attribute 'shape'" that stopped the LTX 2.3 Foley presets.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=SkXrYezeEDc"><img src="https://img.youtube.com/vi/SkXrYezeEDc/maxresdefault.jpg" width="100%" alt="Audio to Video With LTX 2: Make One Image Sing Any Song in ComfyUI (45-Second Demo)"></a><br><a href="https://www.youtube.com/watch?v=SkXrYezeEDc"><b>Audio to Video With LTX 2: Make One Image Sing Any Song in ComfyUI (45-Second Demo)</b></a><br><a href="https://furkangozukara.com/videos/make-any-image-sing-or-talk-45-second-lip-sync-videos-with-ltx-2/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=4weJQf7KmBg"><img src="https://img.youtube.com/vi/4weJQf7KmBg/maxresdefault.jpg" width="100%" alt="LTX 2 Audio to Video - 45 Second Raw Demo Video Amazing - As low as 6 GB GPUs local Windows"></a><br><a href="https://www.youtube.com/watch?v=4weJQf7KmBg"><b>LTX 2 Audio to Video - 45 Second Raw Demo Video Amazing - As low as 6 GB GPUs local Windows</b></a><br><a href="https://furkangozukara.com/videos/ltx-2-audio-to-video-45-second-raw-demo-video-amazing-as-low-as-6-gb/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [LTX-2.5 in ComfyUI: Setup, VRAM, Speed, Audio and Low-VRAM Runs](https://furkangozukara.com/guides/ltx-2-5-comfyui-local-video-guide/): LTX-2.5 in ComfyUI: files, setup, enhancer trap, audio to video. RTX 5090: 5 s 1280x704 clip in 40 to 56 s, 23 to 24 s with a new seed; low-VRAM runs.
+- [LTX 2 Ultimate Tutorial: ComfyUI & SwarmUI on Windows and Cloud](https://furkangozukara.com/apps/ltx-2-ultimate-tutorial-comfyui-swarmui-on-windows-and-cloud/): LTX2 video tutorial covering ComfyUI and SwarmUI setup, model downloads and ready presets plus Z-Image Base, on GPUs with as low as 6 GB VRAM.
+- [Best Local AI Video Model 2026: MiniMax H3 vs LTX-2.5 vs Wan 2.2](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/): One photo, one prompt, three models on our RTX 5090: MiniMax H3, LTX-2.5 and Wan 2.2 times, VRAM and frames, picks by VRAM, free ComfyUI and SwarmUI setup.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Improvements for MiniMax H3 Video Continuation and LTX 2.5](https://www.patreon.com/posts/167729645)**: ComfyUI V131 lets MiniMax H3 continue videos from the final 1 to 56 frames with its native clip guide, and V129 adds 8 official LTX 2.5 presets with audio. ([guide](https://furkangozukara.com/apps/comfyui-improvements-for-minimax-h3-video-continuation-and-ltx-2-5/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+- **[SwarmUI Latest Updates: Fibo 2.0, FastH3 Omni and New Presets](https://www.patreon.com/posts/173185208)**: SwarmUI update log with the four latest releases; V184 adds the Fibo 2.0, MOSS Image Edit and FastH3 Omni models and grows Amazing SwarmUI Presets to 84. ([guide](https://furkangozukara.com/apps/swarmui-latest-updates-fibo-2-0-fasth3-omni-and-new-presets/))
+
+## ❓ Questions and answers
+
+**How do I run LTX 2.5 in ComfyUI?**
+
+The [SECourses ComfyUI installer](https://www.patreon.com/posts/105023709) installs these nodes and includes LTX 2.5 presets. The [LTX-2.5 guide](https://furkangozukara.com/guides/ltx-2-5-comfyui-local-video-guide/) explains files, VRAM and speed.
+
+**How do I fix the AttentionTensorContainer error?**
+
+Use this fork in place of the original node pack. The SECourses installers switch an existing install to it.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # ComfyUI-LTXVideo
 
 [![GitHub](https://img.shields.io/badge/LTX-Repo-blue?logo=github)](https://github.com/Lightricks/LTX-2)
